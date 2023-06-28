@@ -3,6 +3,7 @@
 ## Linux all steps.
 
 ### Step 1: Install Rust
+```bash
 sudo apt-get update 
 sudo apt install build-essential
 sudo apt-get install clang
@@ -16,14 +17,19 @@ rustup update
 rustup target add wasm32-unknown-unknown
 rustup toolchain install nightly
 rustup target add --toolchain nightly wasm32-unknown-unknown
+```
 
 ### Step 2: Install Subtensor
+````bash
 git clone https://github.com/opentensor/subtensor.git
 cd subtensor
 cargo build --release
+```
 
 ### Step 3: Run Chain
+```bash
 ./scripts/localnet.sh
+```
 
 ### Step 4: Visit Frontend.
 1. From the same machine running the chain, navigate to https://polkadot.js.org/apps
@@ -34,6 +40,7 @@ cargo build --release
 ## MacOS all steps.
 
 ### Step 1: Install Rust
+```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
 brew update
 brew install cmake
@@ -46,14 +53,19 @@ rustup update
 rustup target add wasm32-unknown-unknown
 rustup toolchain install nightly
 rustup target add --toolchain nightly wasm32-unknown-unknown
+```
 
 ### Step 2: Install Subtensor
+```bash
 git clone https://github.com/opentensor/subtensor.git
 cd subtensor
 cargo build --release
+```
 
 ### Step 3: Run Chain
+```bash
 ./scripts/localnet.sh
+```
 
 ### Step 4: Visit Frontend.
 1. From the same machine running the chain, navigate to https://polkadot.js.org/apps
