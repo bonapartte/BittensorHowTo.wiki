@@ -1,4 +1,4 @@
-# Creating a local Subtensor Node and Subnetwork
+# Running A Local Subtensor Chain
 
 ## Linux all steps.
 
@@ -35,7 +35,6 @@ cargo build --release
 1. From the same machine running the chain, navigate to https://polkadot.js.org/apps
 2. Select the drop down from the **top left corner**, which will open the networks Parachain's tab.
 3. Unfold "Development" and enter the custom endpoint: ws://127.0.0.1:9947/
-
 
 ## MacOS all steps.
 
