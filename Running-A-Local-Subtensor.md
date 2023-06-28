@@ -20,7 +20,7 @@ rustup target add --toolchain nightly wasm32-unknown-unknown
 ```
 
 ### Step 2: Install Subtensor
-````bash
+```bash
 git clone https://github.com/opentensor/subtensor.git
 cd subtensor
 cargo build --release
